@@ -1,7 +1,7 @@
 # Algoritmo ver Video YouTube
 
 1. Encender laptop
-2. Insertar contraseña de mi usuario.
+2. Insertar contraseña de mi usuario
 3. Buscar navegador<br>
     1.  Si tiene Firefox<br>
         1. Usar Firefox
